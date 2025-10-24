@@ -1,0 +1,110 @@
+# --- Python bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+.venv*/
+pip-wheel-metadata/
+
+# --- Build / Packaging ---
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+*.manifest
+*.spec
+
+# --- Logs, Outputs & Temp files ---
+*.log
+*.out
+*.tmp
+*.bak
+*.swp
+*.swo
+*.pid
+
+# --- Jupyter / IPython ---
+.ipynb_checkpoints/
+
+# --- IDEs & Editors ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Environment files ---
+.env
+*.env
+.env.*
+
+# --- Cache / Test / Coverage ---
+.pytest_cache/
+.tox/
+coverage.xml
+htmlcov/
+*.cover
+*.coverage
+.cache/
+nosetests.xml
+
+# --- Project-specific ---
+# Ignore any generated output or captured frames
+frames/
+captures/
+outputs/
+results/
+
+# Ignore local cascade or model files if downloaded/generated
+# *.xml
+*.yml
+*.yaml
+*.json
+*.dat
+*.h5
+*.weights
+
+# --- OS-specific junk files ---
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+.Spotlight-V100
+.Trashes
+.apdisk
+Icon?
+Network Trash Folder
+Temporary Items
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.nfs*
+
+# --- Miscellaneous ---
+# VS Code and JetBrains metadata sometimes regenerate automatically
+*.iml
+*.sublime-workspace
+*.sublime-project
+*.orig
+
+# --- Backup / Sync tools ---
+.sync/
+.synk/
+.dropbox/
+.gitignore~
+
+# --- End of File ---
